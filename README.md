@@ -3,8 +3,6 @@
 ## Machine learning project: Customer analysis
 The intent of this project is to be able to successfully apply classification and clustering on a dataset and be able to analyze and make predictions that are relevant to the goal predefined.
 For this project I have chosen a dataset which collects the data that is necessary to analyse a customer behavior when making a purchase within a company, so a *Customer Personality Analysis*.
-The link to find the dataset that was used is:
-https://www.kaggle.com/datasets/imakash3011/customer-personality-analysis
 
 **GOAL**: 
 1. Predict whether offers are an effective method to have a client buy in the store - We will be doing this by using binary classification of the attribute "Response", since it tells us whether a customer accepted the offer (1) or refused (0) - classify features values in 1 or 0. It is done in this notebook.
