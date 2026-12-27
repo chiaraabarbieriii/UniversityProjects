@@ -82,3 +82,18 @@ The second is the balance between positive content (such as sharing achievements
 Finally, the third reason could be external events, such as the pandemic, lockdown, and extreme weather conditions.
 
 *When I have done this project?* This project was done on the third year, second semester, of the Bachelor in Artificial Intelligence.
+
+## Fake news detector
+**Goal**:
+In today’s society, fake news represents a major issue that is still not discussed enough. False or misleading information is widespread across the internet and can concern a wide range of topics, from relatively harmless subjects such as gossip to more sensitive areas such as politics, health, and social issues.
+While some fake news may simply create confusion, other forms can be harmful, hateful, or manipulative, influencing public opinion and individual decision-making. For this reason, it is important to develop tools that can help users assess the reliability of online information and protect themselves from misinformation.
+This project aims to build a fake news verification system that classifies a textual claim as Supported or Refuted by using evidence retrieved from Wikipedia.
+
+*When I have done this project?* This project was done on the first year, second semester, of the Master in Artificial Intelligence for Science and Technology.
+
+## Advanced Data Management: City Mobility Platform
+**Goal**:
+The aim of this project was to implement the data management component of a city mobility platform designed to support the short-term rental of shared electric vehicles across multiple cities in Italy. The system is designed to manage four main types of data: users, trips, stations, and events generated during trips. 
+A central aspect of the project is the comparison of three different database management paradigms: the Relational Database Management System (RDBMS), the Document Database Management System (DDBMS), and the Graph Database Management System (GDBMS).
+
+*When I have done this project?* This project was done on the first year, second semester, of the Master in Artificial Intelligence for Science and Technology.
